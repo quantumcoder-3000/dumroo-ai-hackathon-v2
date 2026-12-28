@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Relay · Agent network</title><link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg"></head>
+<body><div id="root"><main>Initializing Relay…</main></div>
+<script src="network.js"></script><script src="app.js"></script><script>
+if(location.hostname==='127.0.0.1'||location.hostname==='localhost'){
+let v;setInterval(async()=>{try{let r=await fetch('/version');if(!r.ok)return;let s=await r.text();if(v&&v!==s)location.reload();v=s}catch{}},1800)}
+</script></body></html>
+
