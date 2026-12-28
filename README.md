@@ -2,6 +2,8 @@
 
 Dumroo Hackathon 2026 / Problem 2
 
+[Watch the narrated 67-second demo](https://raw.githubusercontent.com/quantumcoder-3000/dumroo-ai-hackathon-v2/main/submission/Relay-Demo.mp4) · [One-page proposal](submission/Relay-Proposal.pdf) · [Notes](submission/Notes.txt)
+
 **Try it immediately** — download the [source ZIP](https://github.com/quantumcoder-3000/dumroo-ai-hackathon-v2/archive/refs/heads/main.zip), extract it and open **index.html** in current desktop Chrome or Edge. Alternatively, with Node.js 22 or newer run `node server.js` and open http://127.0.0.1:4278. No packages, accounts or API keys. All data is fictional. No remote requests from the agents.
 
 ## A 90-second walkthrough
@@ -29,3 +31,4 @@ Run `node test.js` for all three attacks, receipt mutation, cancellation and 100
 ## AI log
 
 OpenAI Codex assisted with design, code, UI, tests, documentation and the demo. Antigravity’s earlier VouchNet README supplied context. An early checker compared raw lines, so formatting could hide duplicate entries. The final implementation validates rows and normalizes IDs. An earlier sample preview also had no independent verification. The final verifier uses a separate pairwise algorithm. All example accounts and invoices are synthetic.
+
