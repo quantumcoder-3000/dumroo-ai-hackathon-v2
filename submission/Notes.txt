@@ -1,0 +1,7 @@
+Relay — Dumroo Problem 2 | Krish Majhi
+
+Repository: https://github.com/quantumcoder-3000/dumroo-ai-hackathon-v2
+
+Extract the repository and open index.html in desktop Chrome or Edge, or run node server.js with Node 22+. Choose Run audit, then Inspect receipt and change the total by ₹1. Attack lab runs all three adversarial cases independently. Run node test.js for reproducible checks.
+
+Scout discovers an analyst and a verifier with different owners. Two independent algorithms agree on ₹2,000 of duplicate invoices. Signed reviews alone cannot buy reputation. A dishonest worker is quarantined and the job is reassigned. All agents and data are fictional, with local, session-only keys and no external actions.
