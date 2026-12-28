@@ -80,7 +80,8 @@ const Relay = (() => {
       while(true){
         const pool=rank('match'),worker=pool[0]
         if(!worker)throw Error('No eligible analyst')
-        const judge=rank('verify',worker.owner)[0]
+        // A verifier must also be independent of potential fallback analysts.
+        const judge=rank('verify',worker.owner).find(v=>!pool.some(w=>w.owner===v.owner))
         if(!judge)throw Error('No independent verifier')
         const team=['Scout',worker.name,judge.name]
         await tell('Scout','Selected '+worker.name,pool.map(a=>a.name+' '+a.score).join(' / ')+' · ranked by trust',team)
@@ -140,3 +141,4 @@ const Relay = (() => {
   return {network,sample,parse,match,audit}
 })()
 if(typeof module!=='undefined')module.exports=Relay
+
