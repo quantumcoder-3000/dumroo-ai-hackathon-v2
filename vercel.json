@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "node -e \"const fs=require('node:fs');fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','mark.svg','style.css','network.js','app.js']) fs.copyFileSync(f,'dist/'+f)\"",
+  "outputDirectory": "dist"
+}
